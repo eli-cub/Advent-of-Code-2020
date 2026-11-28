@@ -1,0 +1,4 @@
+input.txt
+inputs/
+node_modules/
+.DS_Store
